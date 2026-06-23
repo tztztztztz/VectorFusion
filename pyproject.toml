@@ -1,0 +1,27 @@
+[project]
+name = "vectorfusion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10.19"
+dependencies = [
+    "torch",
+    "torchvision",
+    # start of diffvg dependencies
+    "numpy<2",
+    "scikit-image>=0.21,<0.23",
+    "Pillow>=9.5,<11",
+    "svgwrite==1.4.1",
+    "svgpathtools==1.4.1",
+    "cssutils==2.2.0",
+    "visdom==0.1.8",
+    "cmake<4",
+    "ninja",
+    "setuptools>=82.0.1",
+    "wheel>=0.47.0",
+    "matplotlib>=3.10.9",
+    "torch-tools==0.1.5",
+    # end of diffvg dependencies
+    "diffusers>=0.38.0",
+    "transformers>=5.12.1",
+]
